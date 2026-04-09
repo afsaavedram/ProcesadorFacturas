@@ -1,0 +1,222 @@
+{
+  "files": {
+    "1..pdf": {
+      "rel_path": "1..pdf",
+      "nombre_pdf": "1..pdf",
+      "factura_no": "002-917-000023358",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88448",
+      "lugar_venta": "CORAL SUCRE",
+      "numero_autorizacion": "0203202601019007200200120029170000233587876481219",
+      "line_items": [
+        {
+          "cod_principal": "X9MG159",
+          "cant": 1.0,
+          "descripcion": "MCD AC FRESA BOLSA FAMILIAR 320GX24",
+          "precio_unit": 1.83,
+          "precio_total": 1.83
+        }
+      ],
+      "line_keys": [
+        "002-917-000023358|X9MG159|1..pdf|MCD AC FRESA BOLSA FAMILIAR 320GX24"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.1008697,
+      "created_time": 1775648951.8928947,
+      "size": 14539
+    },
+    "10..pdf": {
+      "rel_path": "10..pdf",
+      "nombre_pdf": "10..pdf",
+      "factura_no": "018-088-000024409",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88447",
+      "lugar_venta": "CORAL MONAY",
+      "numero_autorizacion": "0203202601019007200200120180880000244096253422219",
+      "line_items": [
+        {
+          "cod_principal": "X9MG191",
+          "cant": 1.0,
+          "descripcion": "MEGAPAKETICO FL 95GX32",
+          "precio_unit": 1.13,
+          "precio_total": 1.13
+        }
+      ],
+      "line_keys": [
+        "018-088-000024409|X9MG191|10..pdf|MEGAPAKETICO FL 95GX32"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.1088507,
+      "created_time": 1775675881.2499182,
+      "size": 14536
+    },
+    "2..pdf": {
+      "rel_path": "2..pdf",
+      "nombre_pdf": "2..pdf",
+      "factura_no": "003-088-000024617",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88453",
+      "lugar_venta": "CORAL GUAYAQUIL",
+      "numero_autorizacion": "0203202601019007200200120030880000246174402995010",
+      "line_items": [
+        {
+          "cod_principal": "X9MG162",
+          "cant": 1.0,
+          "descripcion": "MCD AC CHOCOLATE BOLSA FAMILIAR 320GX24",
+          "precio_unit": 1.83,
+          "precio_total": 1.83
+        },
+        {
+          "cod_principal": "X9MG383",
+          "cant": 3.0,
+          "descripcion": "FROOT LOOPS PRADA 210GR",
+          "precio_unit": 2.26,
+          "precio_total": 6.78
+        }
+      ],
+      "line_keys": [
+        "003-088-000024617|X9MG162|2..pdf|MCD AC CHOCOLATE BOLSA FAMILIAR 320GX24",
+        "003-088-000024617|X9MG383|2..pdf|FROOT LOOPS PRADA 210GR"
+      ],
+      "line_count": 2,
+      "modified_time": 1774550552.0918877,
+      "created_time": 1775648951.9364932,
+      "size": 14768
+    },
+    "3..pdf": {
+      "rel_path": "3..pdf",
+      "nombre_pdf": "3..pdf",
+      "factura_no": "003-088-000024618",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88452",
+      "lugar_venta": "CORAL GUAYAQUIL",
+      "numero_autorizacion": "0203202601019007200200120030880000246184084459215",
+      "line_items": [
+        {
+          "cod_principal": "X9MG384",
+          "cant": 1.0,
+          "descripcion": "ZUCARITAS PRADA 275GR",
+          "precio_unit": 2.26,
+          "precio_total": 2.26
+        }
+      ],
+      "line_keys": [
+        "003-088-000024618|X9MG384|3..pdf|ZUCARITAS PRADA 275GR"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.1636977,
+      "created_time": 1775675880.9980202,
+      "size": 14535
+    },
+    "4..pdf": {
+      "rel_path": "4..pdf",
+      "nombre_pdf": "4..pdf",
+      "factura_no": "003-088-000024619",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88451",
+      "lugar_venta": "CORAL GUAYAQUIL",
+      "numero_autorizacion": "0203202601019007200200120030880000246196723559410",
+      "line_items": [
+        {
+          "cod_principal": "X9MG163",
+          "cant": 5.0,
+          "descripcion": "MCD AC CHOCOLATE POPULAR 150GX32",
+          "precio_unit": 1.04,
+          "precio_total": 5.2
+        }
+      ],
+      "line_keys": [
+        "003-088-000024619|X9MG163|4..pdf|MCD AC CHOCOLATE POPULAR 150GX32"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.152197,
+      "created_time": 1775675881.0331461,
+      "size": 14528
+    },
+    "5..pdf": {
+      "rel_path": "5..pdf",
+      "nombre_pdf": "5..pdf",
+      "factura_no": "005-088-000006551",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88345",
+      "lugar_venta": "CORAL TARQUI",
+      "numero_autorizacion": "0203202601019007200200120050880000065518931424010",
+      "line_items": [
+        {
+          "cod_principal": "X86071A",
+          "cant": 2.0,
+          "descripcion": "CEREAL FROOT LOOPS KELLOSS 370G",
+          "precio_unit": 3.83,
+          "precio_total": 7.66
+        }
+      ],
+      "line_keys": [
+        "005-088-000006551|X86071A|5..pdf|CEREAL FROOT LOOPS KELLOSS 370G"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.144985,
+      "created_time": 1775675881.069467,
+      "size": 14517
+    },
+    "6..pdf": {
+      "rel_path": "6..pdf",
+      "nombre_pdf": "6..pdf",
+      "factura_no": "005-088-000006552",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88344",
+      "lugar_venta": "CORAL TARQUI",
+      "numero_autorizacion": "0203202601019007200200120050880000065529851244013",
+      "line_items": [
+        {
+          "cod_principal": "X86072C",
+          "cant": 13.0,
+          "descripcion": "CEREAL FROOTLOOPS KELLOGGS 230G",
+          "precio_unit": 2.8104,
+          "precio_total": 36.54
+        }
+      ],
+      "line_keys": [
+        "005-088-000006552|X86072C|6..pdf|CEREAL FROOTLOOPS KELLOGGS 230G"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.138098,
+      "created_time": 1775675881.1049945,
+      "size": 14530
+    },
+    "9..pdf": {
+      "rel_path": "9..pdf",
+      "nombre_pdf": "9..pdf",
+      "factura_no": "013-088-000029542",
+      "fecha_emision": "02/03/2026",
+      "observacion": "88343",
+      "lugar_venta": "CORAL RACAR",
+      "numero_autorizacion": "0203202601019007200200120130880000295423215443316",
+      "line_items": [
+        {
+          "cod_principal": "X9MG683",
+          "cant": 8.0,
+          "descripcion": "CEREAL ZUCARITAS 24X420G",
+          "precio_unit": 3.83,
+          "precio_total": 30.64
+        }
+      ],
+      "line_keys": [
+        "013-088-000029542|X9MG683|9..pdf|CEREAL ZUCARITAS 24X420G"
+      ],
+      "line_count": 1,
+      "modified_time": 1774550552.118136,
+      "created_time": 1775675881.2140956,
+      "size": 14551
+    }
+  },
+  "active_by_invoice": {
+    "002-917-000023358": "1..pdf",
+    "018-088-000024409": "10..pdf",
+    "003-088-000024617": "2..pdf",
+    "003-088-000024618": "3..pdf",
+    "003-088-000024619": "4..pdf",
+    "005-088-000006551": "5..pdf",
+    "005-088-000006552": "6..pdf",
+    "013-088-000029542": "9..pdf"
+  }
+}

@@ -1,0 +1,35 @@
+{
+    "paths": {
+        "carpeta_facturas": "",
+        "archivo_excel": "",
+        "directorio_logs": "logs",
+        "archivo_estado": "data/state.json"
+    },
+    "excel": {
+        "hoja": "Registro Gerardo Ortiz",
+        "tabla": "Tabla_Registro_Gerardo_Ortiz"
+    },
+    "processing": {
+        "mode": "incremental",
+        "procesar_subcarpetas": true,
+        "criterio_factura_vigente": "modified_datetime",
+        "valor_estado_activo": "Activo"
+    },
+    "columns": {
+        "nombre_pdf": "Nombre PDF",
+        "factura_no": "Factura No.",
+        "fecha_emision": "Fecha Emisión",
+        "cod_principal": "Cod. Principal",
+        "cant": "Cant.",
+        "descripcion": "Descripción",
+        "precio_unit": "Precio unit.",
+        "precio_total": "Precio Total",
+        "observacion": "Observación",
+        "lugar_venta": "Lugar venta",
+        "numero_autorizacion": "Número de autorización",
+        "estado": "Estado"
+    },
+    "logging": {
+        "level": "INFO"
+    }
+}
